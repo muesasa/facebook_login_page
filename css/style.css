@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.header-home {
+    width: 60%;
+    margin: auto;
+}
+
+/* left-side */
+
+.left-side{
+    float: left;
+    margin-top: 80px;
+}
+
+.left-side p{
+    font-family: sans-serif;
+    line-height: 1.8;
+    margin-left: 29px;
+    font-size: 20px;
+    
+}
+
+
+/* right-side */
+.right-side{
+    float: right;
+    margin-top: 80px;
+
+}
+.right-side form {
+    width: 300px;
+    padding: 30px;
+    
+}
+.right-side input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px 5px;
+    border: #0000003c 1px solid ;
+    border-radius: 3px;
+
+}
+
+.right-side .login {
+    background-color: #355ef2;
+    color: white;
+}
+.right-side a{
+    display: block;
+    margin-bottom: 30px;
+    font-family: sans-serif;
+}
+.right-side a:nth-of-type(1) {
+    text-decoration: none;
+    text-align: center;
+    
+}
+.right-side a:nth-of-type(2) {
+    width: 60%;
+    padding: 10px 5px;
+    color: white;
+    margin-top: 20px;
+    margin-left: 60px;
+    text-decoration: none;
+    background-color: green;
+    border-radius: 5px;
+    text-align: center;
+}
